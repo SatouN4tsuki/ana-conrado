@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Conrado | Desenvolvimento Humano & Corporativo</title>
+  <meta name="description" content="A evolução começa nas pessoas. Treinamentos, consultoria corporativa e mentoria individual com Ana Conrado (antiga AC Treinamentos)." />
+  
+  <!-- Google Fonts: Lato e Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  
+  <!-- CSS Externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVEGAÇÃO -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand-logo" aria-label="Ana Conrado - Início">
+        <span class="brand-name">Ana Conrado</span>
+        <span class="brand-slogan-wrap">
+          <span class="brand-ribbon">“A evolução começa nas</span>
+          <span class="brand-highlight">pessoas”</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Soluções</a>
+        <a href="#publico">Para Quem É</a>
+        <a href="#metodologia">Metodologia</a>
+        <a href="#contato" class="btn btn-primary btn-sm">Falar com Ana</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="badge">Antiga AC Treinamentos • Nova Fase</span>
+        <h1>A evolução das empresas começa nas <span>pessoas</span>.</h1>
+        <p>
+          Desenvolvemos competências comportamentais e profissionais por meio de treinamentos corporativos, consultoria estratégica e mentorias individuais para líderes e equipes que buscam alta performance.
+        </p>
+        <div class="hero-actions">
+          <a href="#contato" class="btn btn-primary">Agendar Diagnóstico</a>
+          <a href="#servicos" class="btn btn-outline">Conhecer Soluções</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="brand-showcase">
+          <p class="showcase-label">Posicionamento & Propósito</p>
+          <div class="brand-logo large">
+            <span class="brand-name">Ana Conrado</span>
+            <span class="brand-slogan-wrap">
+              <span class="brand-ribbon">“A evolução começa nas</span>
+              <span class="brand-highlight">pessoas”</span>
+            </span>
+          </div>
+          <hr class="divider" />
+          <ul class="hero-highlights">
+            <li><strong>+ Autoridade:</strong> Evolução da marca AC Treinamentos</li>
+            <li><strong>+ Resultados:</strong> Foco prático em vendas, liderança e atendimento</li>
+            <li><strong>+ Humanização:</strong> Metodologia didática aplicada à realidade do negócio</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE & ESSÊNCIA -->
+  <section class="section bg-light" id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Essência da Marca</span>
+        <h2>De AC Treinamentos para Ana Conrado</h2>
+        <p>
+          Uma transição estratégica para fortalecer a autoridade, a proximidade e a entrega personalizada no desenvolvimento humano e organizacional.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card reveal">
+          <div class="pillar-number">01</div>
+          <h3>Autoridade & Confiança</h3>
+          <p>Experiência consolidada na capacitação de profissionais e estruturação de equipes comerciais e de atendimento.</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-number">02</div>
+          <h3>Didática Aplicada</h3>
+          <p>Conteúdos objetivos e aplicáveis no dia a dia, transformando teoria em hábitos e resultados mensuráveis.</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-number">03</div>
+          <h3>Visão Humanizada</h3>
+          <p>Pessoas engajadas e bem preparadas são o principal ativo competitivo de qualquer organização.</p>
+        </div>
+        <div class="pillar-card reveal">
+          <div class="pillar-number">04</div>
+          <h3>Foco em Performance</h3>
+          <p>Alinhamento entre cultura organizacional, comunicação assertiva e metas reais de crescimento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS E SOLUÇÕES -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfólio de Soluções</span>
+        <h2>Como impulsionamos você e sua empresa</h2>
+        <p>Programas desenhados sob medida para cada estágio de maturidade profissional e empresarial.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-bar reveal" role="tablist">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="treinamentos">Treinamentos</button>
+        <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+        <button class="filter-btn" data-filter="individual">Individual</button>
+      </div>
+
+      <!-- Grid de Serviços -->
+      <div class="services-grid" id="servicesGrid">
+        <article class="service-card reveal" data-category="treinamentos">
+          <span class="service-type">Treinamento</span>
+          <h3>Vendas e Negociação</h3>
+          <p>Técnicas modernas de abordagem, contorno de objeções, fechamento e construção de relacionamento duradouro com clientes.</p>
+          <button class="btn-link open-modal" data-service="vendas">Ver detalhes →</button>
+        </article>
+
+        <article class="service-card reveal" data-category="treinamentos">
+          <span class="service-type">Treinamento</span>
+          <h3>Atendimento ao Cliente</h3>
+          <p>Excelência na experiência do cliente, postura profissional, empatia e resolução ágil de conflitos.</p>
+          <button class="btn-link open-modal" data-service="atendimento">Ver detalhes →</button>
+        </article>
+
+        <article class="service-card reveal" data-category="treinamentos">
+          <span class="service-type">Treinamento</span>
+          <h3>Comunicação e Oratória</h3>
+          <p>Clareza, persuasão, segurança ao falar em público e comunicação não violenta no ambiente corporativo.</p>
+          <button class="btn-link open-modal" data-service="comunicacao">Ver detalhes →</button>
+        </article>
+
+        <article class="service-card reveal" data-category="corporativo">
+          <span class="service-type">Liderança</span>
+          <h3>Desenvolvimento de Lideranças</h3>
+          <p>Formação de líderes capazes de delegar, dar feedbacks construtivos, engajar times e sustentar resultados.</p>
+          <button class="btn-link open-modal" data-service="lideranca">Ver detalhes →</button>
+        </article>
+
+        <article class="service-card reveal" data-category="corporativo">
+          <span class="service-type">Consultoria</span>
+          <h3>Consultoria Corporativa</h3>
+          <p>Diagnóstico organizacional, mapeamento de gargalos comportamentais e plano de ação personalizado para empresas.</p>
+          <button class="btn-link open-modal" data-service="consultoria">Ver detalhes →</button>
+        </article>
+
+        <article class="service-card reveal" data-category="individual">
+          <span class="service-type">Mentoria</span>
+          <h3>Mentoria Individual</h3>
+          <p>Acompanhamento exclusivo para empresários, gestores e profissionais em transição ou ascensão de carreira.</p>
+          <button class="btn-link open-modal" data-service="mentoria">Ver detalhes →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÚBLICO-ALVO -->
+  <section class="section bg-navy text-white" id="publico">
+    <div class="container">
+      <div class="section-header light reveal">
+        <span class="section-tag orange">Público-Alvo</span>
+        <h2>Para quem são nossas soluções?</h2>
+        <p>Atuamos diretamente com quem toma decisões e com quem faz a operação acontecer todos os dias.</p>
+      </div>
+
+      <div class="audience-grid">
+        <div class="audience-item reveal">
+          <h3>Empresários</h3>
+          <p>Que desejam estruturar equipes autônomas, elevar o padrão de entrega e escalar resultados com consistência.</p>
+        </div>
+        <div class="audience-item reveal">
+          <h3>Gestores e Líderes</h3>
+          <p>Que buscam ferramentas práticas de gestão de pessoas, comunicação assertiva e condução de equipes.</p>
+        </div>
+        <div class="audience-item reveal">
+          <h3>Equipes Comerciais</h3>
+          <p>Que precisam aumentar taxas de conversão, melhorar a negociação e fortalecer o pós-venda.</p>
+        </div>
+        <div class="audience-item reveal">
+          <h3>Profissionais em Evolução</h3>
+          <p>Que querem aprimorar suas soft skills, oratória e posicionamento para conquistar novos patamares na carreira.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METODOLOGIA -->
+  <section class="section bg-light" id="metodologia">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Como Trabalhamos</span>
+        <h2>Metodologia em 4 Etapas</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-box reveal">
+          <span class="step-badge">Etapa 1</span>
+          <h3>Diagnóstico</h3>
+          <p>Imersão na realidade da empresa ou do profissional para mapear desafios, cultura e metas.</p>
+        </div>
+        <div class="step-box reveal">
+          <span class="step-badge">Etapa 2</span>
+          <h3>Personalização</h3>
+          <p>Desenho do treinamento, consultoria ou mentoria alinhado exatamente às dores identificadas.</p>
+        </div>
+        <div class="step-box reveal">
+          <span class="step-badge">Etapa 3</span>
+          <h3>Execução Prática</h3>
+          <p>Encontros dinâmicos, estudos de caso reais e ferramentas aplicáveis imediatamente.</p>
+        </div>
+        <div class="step-box reveal">
+          <span class="step-badge">Etapa 4</span>
+          <h3>Acompanhamento</h3>
+          <p>Mensuração de evolução comportamental, ajustes de rota e consolidação dos resultados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / DIAGNÓSTICO -->
+  <section class="section" id="contato">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-tag">Vamos Conversar</span>
+        <h2>Pronto para impulsionar sua equipe ou carreira?</h2>
+        <p>
+          Preencha os dados ao lado para solicitar uma proposta personalizada de treinamento, consultoria corporativa ou mentoria individual.
+        </p>
+
+        <div class="contact-details">
+          <div class="detail-row">
+            <strong>Atendimento:</strong>
+            <span>Presencial e Online (In Company & Individual)</span>
+          </div>
+          <div class="detail-row">
+            <strong>Marca:</strong>
+            <span>Ana Conrado (Antiga AC Treinamentos)</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">E-mail corporativo ou pessoal *</label>
+            <input type="email" id="email" name="email" placeholder="voce@empresa.com.br" required />
+          </div>
+          <div class="form-group">
+            <label for="telefone">WhatsApp / Telefone *</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="interesse">Solução de interesse *</label>
+          <select id="interesse" name="interesse" required>
+            <option value="">Selecione uma opção...</option>
+            <option value="Treinamento de Vendas e Negociação">Treinamento de Vendas e Negociação</option>
+            <option value="Atendimento ao Cliente">Atendimento ao Cliente</option>
+            <option value="Comunicação e Oratória">Comunicação e Oratória</option>
+            <option value="Desenvolvimento de Lideranças">Desenvolvimento de Lideranças</option>
+            <option value="Consultoria Corporativa">Consultoria Corporativa</option>
+            <option value="Mentoria Individual">Mentoria Individual</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem">Conte brevemente seu objetivo</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Ex.: Gostaria de treinar uma equipe comercial de 15 pessoas..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Solicitar Proposta</button>
+        <p class="form-feedback" id="formFeedback" role="alert"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="brand-logo footer-logo">
+          <span class="brand-name">Ana Conrado</span>
+          <span class="brand-slogan-wrap">
+            <span class="brand-ribbon">“A evolução começa nas</span>
+            <span class="brand-highlight">pessoas”</span>
+          </span>
+        </div>
+        <p>Desenvolvimento humano, capacitação profissional, consultoria corporativa e mentoria individual.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre a Marca</a>
+        <a href="#servicos">Soluções</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear"></span> Ana Conrado • Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALHES DO SERVIÇO -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Fechar janela">&times;</button>
+      <span class="section-tag" id="modalCategory">Categoria</span>
+      <h3 id="modalTitle">Título do Serviço</h3>
+      <p id="modalDescription">Descrição detalhada.</p>
+      <h4>Principais tópicos trabalhados:</h4>
+      <ul id="modalTopics" class="modal-list"></ul>
+      <div class="modal-footer">
+        <a href="#contato" class="btn btn-primary" id="modalCta">Solicitar este programa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Externo -->
+  <script src="script.js"></script>
+</body>
+</html>
